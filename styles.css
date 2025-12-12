@@ -5,6 +5,7 @@
 
 body {
     display: flex;
+    width: 100vw;
     margin: 0px;
     padding: 0px;
     flex-direction: column;
@@ -80,3 +81,92 @@ h1 {
     height: auto;
 }
 
+.information-container {
+    padding: 0 200px;
+}
+
+h2 {
+    margin: 36px;
+    font-size: 36px;
+    font-weight: 900;
+    text-align: center;
+}
+
+.information-element-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.information-element {
+    width: 150px;
+    flex: 1;
+    margin: 0 0 80px 0;
+}
+.information-element p {
+    text-align: center;
+    margin: 0;
+}
+.information-element img {
+    border: 2px solid #3882F6;
+    border-radius: 20px;
+    width: 150px; 
+    height: 150px;
+}
+
+.quote-container {
+    background-color: #E5E7EB;
+    padding: 50px 200px;
+}
+
+.quote-txt {
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+    color: #1F2937;
+    margin: 0;
+}
+
+.quote-credit {
+    text-align: right;
+    font-weight: bold;
+}
+
+.call-to-action-section {
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.call-to-action-container {
+    background-color: #3882F6;
+    border-radius: 5px;
+    padding: 30px 80px;
+
+    display: flex;
+    gap: 80px;
+}
+
+.call-to-action-txt p {
+    margin: 0;
+    color: #F9FAF8;
+}
+
+.call-highlight {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#inverse-btn {
+    border: 2px solid #F9FAF8;
+    border-radius: 8px;
+}
+
+footer {
+    color: #E5E7EB;
+    text-align: center;
+    padding: 24px;
+    background-color: #1F2937;
+    width: 100vw;
+}
